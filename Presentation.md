@@ -1,7 +1,35 @@
+Normally my phone is in my car dock connected to power
+and auxiliary input to the radio.
+
 ![Phone car dock and car radio](images/car dock and radio.jpg)
+
+The plan is to control the music player on my phone with the
+steering wheel buttons.
+
 ![Steering wheel buttons](images/steering wheel buttons.jpg)
+
+When a button is pressed it sends a message over the I-Bus
+to the radio or BMW's optional car phone. This circuit was
+designed to interface with the I-Bus over bluetooth.
+
 ![I-Bus adapter schematic](images/schematic.png)
 ![I-Bus adapter circuit board layout](images/board.png)
+
+The board was fabricated and connected to the serial
+bluetooth module.
+
 ![I-Bus adapter circuit boards](images/boards.jpg)
+
+The boards were placed in a small project box and
+connected to a 3-pin jack.
+
 ![I-Bus adapter module open](images/module open.jpg)
+
+The jack connects to a plug that was used by the satellite
+radio module which was removed from the car.
+
 ![I-Bus adapter module installed](images/module installed.jpg)
+
+Messages on the I-Bus have a simple format.
+
+![I-Bus message format diagram](images/message format.png)
