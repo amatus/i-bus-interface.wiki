@@ -30,6 +30,8 @@ radio module which was removed from the car.
 
 ![I-Bus adapter module installed](images/module installed.jpg)
 
-Messages on the I-Bus have a simple format.
+Messages on the I-Bus are received by the phone over bluetooth.
+The IBusIntents app decodes the messages and dispatches intents
+to the music player for next-track, previous-track, and play/pause.
 
 ![I-Bus message format diagram](images/message format.png)
