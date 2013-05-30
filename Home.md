@@ -1,1 +1,1 @@
-Currently this wiki only contains a short [presentation](Presentation) on what I've made so far.
+Currently this wiki only contains a short [presentation](wiki/Presentation) on what I've made so far.
