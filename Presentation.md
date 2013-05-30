@@ -1,0 +1,7 @@
+![Phone car dock and car radio](images/car dock and radio.jpg)
+![Steering wheel buttons](images/steering wheel buttons.jpg)
+![I-Bus adapter schematic](images/schematic.png)
+![I-Bus adapter circuit board layout](images/board.png)
+![I-Bus adapter circuit boards](images/boards.jpg)
+![I-Bus adapter module open](images/module open.jpg)
+![I-Bus adapter module installed](images/module installed.jpg)
