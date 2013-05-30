@@ -1,1 +1,1 @@
-Welcome to the i-bus-interface wiki!
+Currently this wiki only contains a short [presentation](Presentation) on what I've made so far.
