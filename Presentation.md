@@ -35,3 +35,20 @@ The IBusIntents app decodes the messages and dispatches intents
 to the music player for next-track, previous-track, and play/pause.
 
 ![I-Bus message format diagram](images/message format.png)
+
+# Version 2.0
+
+![Switched from Eagle to KiCad](images/eagle to kicad.jpg)
+
+![Switched from BT2S to TI CC2541](images/BT2S to CC2541.jpg)
+
+![Switched from custom board to MCP2025](images/MCP2025.jpg)
+
+![CC2541 application circuit](images/CC2541 app.png)
+
+![New board unpopulated](images/unpopulated.jpg)
+
+![QFN soldering](images/QFN.jpg)
+
+![New board populated](images/populated.jpg)
+
