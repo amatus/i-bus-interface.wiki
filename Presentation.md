@@ -42,6 +42,10 @@ to the music player for next-track, previous-track, and play/pause.
 
 ![Switched from BT2S to TI CC2541](images/BT2S to CC2541.jpg)
 
+Serial Port Profile (SPP) => Audio/Video Remote Control Profile (AVRCP)
+
+No Android application needed.
+
 ![Switched from custom board to MCP2025](images/MCP2025.jpg)
 
 ![CC2541 application circuit](images/CC2541 app.png)
